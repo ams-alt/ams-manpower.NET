@@ -1,0 +1,237 @@
+index.html <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AMS Manpower Services: Trusted manpower supply, recruitment, visa processing, and air ticketing for Gulf countries and beyond. Reliable solutions for companies and job seekers.">
+    <meta name="keywords" content="manpower recruitment, visa services, Gulf jobs, air ticketing, immigration support, overseas manpower supply">
+    <meta name="author" content="AMS Manpower Services">
+    <title>AMS Manpower Services - Trusted Manpower & Visa Provider</title>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "AMS Manpower Services",
+        "url": "https://yourdomain.com",  // Replace with your actual URL
+        "logo": "https://via.placeholder.com/150x50?text=AMS+Logo",  // Replace with logo URL
+        "contactPoint": {
+            "@type": "ContactPoint",
+            "telephone": "+1-234-567-890",  // Replace with real number
+            "contactType": "Customer Service"
+        },
+        "sameAs": [
+            "https://wa.me/1234567890"  // Replace with real WhatsApp number
+        ]
+    }
+    </script>
+    <style>
+        /* Global Styles */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #FFFFFF;
+            color: #333333;
+            line-height: 1.6;
+        }
+        h1, h2, h3 {
+            color: #007BFF;
+        }
+        a {
+            color: #007BFF;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        .btn {
+            background-color: #007BFF;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            display: inline-block;
+            margin: 10px 5px;
+        }
+        .btn:hover {
+            background-color: #0056b3;
+        }
+        .section {
+            padding: 50px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+            display: none;
+        }
+        .section.active {
+            display: block;
+        }
+        /* Header */
+        header {
+            background-color: #F8F9FA;
+            padding: 10px 20px;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+        }
+        nav li {
+            margin: 0 15px;
+        }
+        nav a {
+            font-weight: bold;
+        }
+        /* Footer */
+        footer {
+            background-color: #F8F9FA;
+            text-align: center;
+            padding: 20px;
+            color: #666;
+        }
+        /* Images */
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 5px;
+        }
+        .visuals {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            margin: 20px 0;
+        }
+        .visuals img {
+            width: 30%;
+            margin: 10px;
+        }
+        /* Form */
+        form {
+            max-width: 500px;
+            margin: 0 auto;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #CCC;
+            border-radius: 5px;
+        }
+        /* Responsive */
+        @media (max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+            }
+            .visuals img {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#home" onclick="showSection('home')">Home</a></li>
+                <li><a href="#about" onclick="showSection('about')">About Us</a></li>
+                <li><a href="#services" onclick="showSection('services')">Our Services</a></li>
+                <li><a href="#why-choose" onclick="showSection('why-choose')">Why Choose Us</a></li>
+                <li><a href="#contact" onclick="showSection('contact')">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Home Section -->
+        <section id="home" class="section active">
+            <h1>Trusted Manpower & Visa Service Provider</h1>
+            <p>AMS Manpower Services is a leading provider of manpower supply, recruitment, air ticketing, visa processing, and immigration support. We specialize in connecting companies with skilled talent and assisting individuals in securing overseas job opportunities, particularly in Gulf countries. Our commitment to honesty, legality, and reliability ensures seamless solutions for all your manpower needs.</p>
+            <p>Highlighting our expertise in Gulf recruitment, we offer comprehensive ticketing and visa services to make your journey abroad smooth and compliant.</p>
+            <div class="visuals">
+                <img src="https://via.placeholder.com/300x200?text=Office+Team" alt="Professional office team collaborating" loading="lazy">
+                <img src="https://via.placeholder.com/300x200?text=Recruitment" alt="Recruitment process illustration" loading="lazy">
+                <img src="https://via.placeholder.com/300x200?text=Travel+Visa" alt="Travel and visa assistance" loading="lazy">
+            </div>
+            <a href="#contact" class="btn" onclick="showSection('contact')">Apply for Job</a>
+            <a href="https://wa.me/1234567890" class="btn" target="_blank">Contact on WhatsApp</a>  <!-- Replace with real WhatsApp number -->
+        </section>
+
+        <!-- About Us Section -->
+        <section id="about" class="section">
+            <h2>About Us</h2>
+            <p>AMS Manpower Services is a reputable manpower supply and recruitment agency dedicated to delivering honest, legal, and reliable solutions. With years of experience in the industry, we specialize in recruitment, air ticketing, and visa services, ensuring compliance with all international regulations.</p>
+            <p>Our mission is to provide transparent, client-focused manpower solutions that prioritize trust, transparency, and satisfaction. We serve companies seeking top talent and individuals pursuing overseas opportunities, particularly in Gulf countries.</p>
+            <img src="https://via.placeholder.com/600x300?text=AMS+Team" alt="AMS Manpower Services team" loading="lazy">
+        </section>
+
+        <!-- Our Services Section -->
+        <section id="services" class="section">
+            <h2>Our Services</h2>
+            <ul>
+                <li><strong>Manpower Hiring & Recruitment:</strong> We connect companies with qualified candidates for various roles.</li>
+                <li><strong>Overseas & Domestic Manpower Supply:</strong> Reliable supply of manpower for local and international needs, with a focus on Gulf countries.</li>
+                <li><strong>Air Ticketing Services:</strong> Convenient booking of flights for job seekers and travelers.</li>
+                <li><strong>Visa Processing & Assistance:</strong> Expert guidance through visa applications and immigration processes.</li>
+                <li><strong>Documentation & Immigration Support:</strong> Comprehensive support for all required documents and legal procedures.</li>
+            </ul>
+            <img src="https://via.placeholder.com/600x300?text=Services+Illustration" alt="Manpower and visa services overview" loading="lazy">
+        </section>
+
+        <!-- Why Choose Us Section -->
+        <section id="why-choose" class="section">
+            <h2>Why Choose Us</h2>
+            <ul>
+                <li><strong>Trusted Manpower Agency:</strong> We uphold the highest standards of integrity and legality in all operations.</li>
+                <li><strong>End-to-End Recruitment Support:</strong> From sourcing to placement, we handle every step transparently.</li>
+                <li><strong>Transparent Process:</strong> Clear communication and no hidden fees ensure a trustworthy experience.</li>
+                <li><strong>Fast and Reliable Services:</strong> Quick turnaround times for recruitment, ticketing, and visa processing.</li>
+                <li><strong>Dedicated Support Team:</strong> Our experienced team is committed to your satisfaction and success.</li>
+            </ul>
+            <img src="https://via.placeholder.com/600x300?text=Why+Choose+Us" alt="Reasons to choose AMS Manpower Services" loading="lazy">
+        </section>
+
+        <!-- Contact Us Section -->
+        <section id="contact" class="section">
+            <h2>Contact Us</h2>
+            <p><strong>Office Name:</strong> AMS Manpower Services</p>
+            <p><strong>Phone:</strong> +1-234-567-890</p>  <!-- Replace with real number -->
+            <p><strong>Email:</strong> <a href="mailto:info@amsmanpower.com">info@amsmanpower.com</a></p>  <!-- Replace with real email -->
+            <a href="https://wa.me/1234567890" class="btn" target="_blank">Contact on WhatsApp</a>  <!-- Replace with real WhatsApp number -->
+            <h3>Send Us an Inquiry</h3>
+            <form action="#" method="post">  <!-- Replace with real form handler, e.g., Formspree or Netlify Forms -->
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+                <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+                <button type="submit" class="btn">Submit</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 AMS Manpower Services. All rights reserved. | Privacy Policy | Terms of Service</p>
+    </footer>
+
+    <script>
+        function showSection(sectionId) {
+            // Hide all sections
+            const sections = document.querySelectorAll('.section');
+            sections.forEach(section => section.classList.remove('active'));
+            // Show selected section
+            document.getElementById(sectionId).classList.add('active');
+            // Smooth scroll to top
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+        // Default to home on load
+        showSection('home');
+    </script>
+</body>
+</html>
